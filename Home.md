@@ -8,7 +8,6 @@
   * number of jets (with each pT cut)
   * MET distribution
   * MET delta-phi selection
-* Comparison of 25ns samples and 50ns signal samples
-* Comparison of EM+JES calibration and LCW+JES calibration
-* Comparison of different METs
-* Comparison of 25ns samples and 50ns signal samples
+* Comparison of 25ns samples and 50ns signal samples (probably less important)
+* Comparison of EM+JES calibration and LCW+JES calibration (probably less important, go with EM+JES for now)
+* Comparison of different METs (Track vs RefFinal)
