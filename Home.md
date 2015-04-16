@@ -15,5 +15,5 @@
   * MET delta-phi selection
   * lepton pT and isolations (for veto in the case of the 0-lepton analysis)
 * Comparison of 25ns samples and 50ns signal samples (probably less important)
-* Comparison of EM+JES calibration and LCW+JES calibration (probably less important, go with EM+JES for now)
+* Comparison of EM+JES calibration and LCW+JES calibration (probably less important, go with LC+JES for walkthrough, but will have to switch to EM+JES for CONF)
 * Comparison of different METs (Track vs RefFinal)
