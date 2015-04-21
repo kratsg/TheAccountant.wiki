@@ -1,3 +1,5 @@
+Assuming you've `rc compile`'d your packages, you can interactively look at your ROOT files using xAOD objects via the following procedure
+
 ```python
 
 import ROOT
