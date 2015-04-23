@@ -74,11 +74,11 @@ which means, given that I know the sample DID is `110401` with AMI tag `r5853` a
 #### Other possible samples
 
 ```
-PowhegPythia_P2012_ttbar_nonallhad_mtt_1100_1300
-PowhegPythia_P2012_ttbar_nonallhad_mtt_1300_1500
-PowhegPythia_P2012_ttbar_nonallhad_mtt_1500_1700
-PowhegPythia_P2012_ttbar_nonallhad_mtt_1700_2000
-PowhegPythia_P2012_ttbar_nonallhad_mtt_2000p
+mc14_13TeV:mc14_13TeV.184172.PowhegPythia_P2012_ttbar_nonallhad_mtt_1100_1300.merge.DAOD_JETM6.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184173.PowhegPythia_P2012_ttbar_nonallhad_mtt_1300_1500.merge.DAOD_JETM6.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184174.PowhegPythia_P2012_ttbar_nonallhad_mtt_1500_1700.merge.DAOD_JETM6.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184175.PowhegPythia_P2012_ttbar_nonallhad_mtt_1700_2000.merge.DAOD_JETM6.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184176.PowhegPythia_P2012_ttbar_nonallhad_mtt_2000p.merge.DAOD_JETM6.e3232_s1982_s2008_r5787_r5853_p1862/
 ```
 
 # MC15
