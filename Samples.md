@@ -1,6 +1,6 @@
 # MC14 (Rel. 19)
 
-The datasets can be found [here](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/AtlasProductionGroupMC14a#DC14_Datasets) for MC14.
+The datasets can be found [here](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/AtlasProductionGroupMC14a#DC14_Datasets) for MC14. The ptag definitions can be found [here](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/DerivationProductionTeam#Info_on_AtlasDerivation_caches_a).
 
 ## Signal
 
