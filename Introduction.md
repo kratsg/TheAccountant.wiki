@@ -1,0 +1,1 @@
+![Slide 2](images/intro/01152015_SUSYGeneralMeeting.002.png)
