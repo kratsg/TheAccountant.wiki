@@ -38,6 +38,19 @@ mc14_13TeV:mc14_13TeV.204541.Herwigpp_UEEE4_CTEQ6L1_Gtt_G1300_T5000_L900.merge.A
 ### all hadronic
 ### non-all hadronic
 
+We're going to use the derived xAODs here. In particular, I believe the one we care about is
+
+```
+mc14_13TeV:mc14_13TeV.110401.PowhegPythia_P2012_ttbar_nonallhad.merge.DAOD_SUSY4.e2928_s1982_s2008_r5787_r5853_p1862/
+```
+
+According to the (SUSY xAOD Derivations twiki)[https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/SUSYxAODDerivations#Available_SUSY_DxAODs_cache_19_1], 
+
+> 13 TeV skimmed MC: mc14 13TeV%DAOD SUSY%p1862% 
+> 13 TeV unskimmed MC: mc14 13TeV%DAOD SUSY%p1863% (SUSY1) 
+
+which means, given that I know the sample DID is `110401` with AMI tag `r5853` and (panda job)[http://panda.cern.ch/server/pandamon/query?mode=taskquery&qTaskName=mc14%25110401%25&qProjectMode=atlas&qTASEARCH=TASK&qMore=status+!%3D+%27aborted%27&qsubmit=QuerySubmit], we're probably using the `p1862` one.
+
 # MC15
 
 # DC15
