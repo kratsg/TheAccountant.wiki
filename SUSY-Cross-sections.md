@@ -2,7 +2,7 @@ The SUSY cross-sections are available [here](https://twiki.cern.ch/twiki/bin/vie
 
 I have also copied and pasted a shortened version of the table here for quick reference on the relevant gluino mass points:
 
- Interactions - gluinos | Nominal (pb) | ± Uncertainty 
+ Gluino Mass | Nominal (pb) | ± Uncertainty 
 ------------------------|-------------:|:--------------
  1000 GeV               | 3.25388e-01  | ± 16.758%
  1300 GeV               | 4.60525e-02  | ± 19.64%
