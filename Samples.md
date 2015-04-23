@@ -45,6 +45,16 @@ mc14_13TeV:mc14_13TeV.110351.PowhegPythia_P2012_ttbar_allhad.merge.DAOD_JETM8.e3
 
 According to the [JetMET Derivations twiki](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/JsvProduction), as well as samples available using `dq2-ls` -- the above is the only one I can find that fits the bill.
 
+#### Other possible samples
+
+```
+PowhegPythia_P2012_ttbar_allhad_mtt_1100_1300
+PowhegPythia_P2012_ttbar_allhad_mtt_1300_1500
+PowhegPythia_P2012_ttbar_allhad_mtt_1500_1700
+PowhegPythia_P2012_ttbar_allhad_mtt_1700_2000
+PowhegPythia_P2012_ttbar_allhad_mtt_2000p
+```
+
 ### non-all hadronic
 
 We're going to use the derived xAODs here. In particular, I believe the one we care about is `SUSY4`
@@ -60,6 +70,16 @@ According to the [SUSY xAOD Derivations twiki](https://twiki.cern.ch/twiki/bin/v
 > 13 TeV unskimmed MC: mc14 13TeV%DAOD SUSY%p1863% (SUSY1) 
 
 which means, given that I know the sample DID is `110401` with AMI tag `r5853` and [panda job](http://panda.cern.ch/server/pandamon/query?mode=taskquery&qTaskName=mc14%25110401%25&qProjectMode=atlas&qTASEARCH=TASK&qMore=status+!%3D+%27aborted%27&qsubmit=QuerySubmit), we're probably using the `p1862` one.
+
+#### Other possible samples
+
+```
+PowhegPythia_P2012_ttbar_nonallhad_mtt_1100_1300
+PowhegPythia_P2012_ttbar_nonallhad_mtt_1300_1500
+PowhegPythia_P2012_ttbar_nonallhad_mtt_1500_1700
+PowhegPythia_P2012_ttbar_nonallhad_mtt_1700_2000
+PowhegPythia_P2012_ttbar_nonallhad_mtt_2000p
+```
 
 # MC15
 
