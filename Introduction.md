@@ -5,5 +5,4 @@
 ![Slide 6](img/intro/01152015_SUSYGeneralMeeting.006.png)
 ![Slide 7](img/intro/01152015_SUSYGeneralMeeting.007.png)
 ![Slide 8](img/intro/01152015_SUSYGeneralMeeting.008.png)
-![Slide 9](img/intro/01152015_SUSYGeneralMeeting.009.png)
 ![Slide 10](img/intro/01152015_SUSYGeneralMeeting.010.png)
