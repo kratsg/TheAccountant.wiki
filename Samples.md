@@ -48,11 +48,11 @@ According to the [JetMET Derivations twiki](https://twiki.cern.ch/twiki/bin/view
 #### Other possible samples
 
 ```
-PowhegPythia_P2012_ttbar_allhad_mtt_1100_1300
-PowhegPythia_P2012_ttbar_allhad_mtt_1300_1500
-PowhegPythia_P2012_ttbar_allhad_mtt_1500_1700
-PowhegPythia_P2012_ttbar_allhad_mtt_1700_2000
-PowhegPythia_P2012_ttbar_allhad_mtt_2000p
+mc14_13TeV:mc14_13TeV.184177.PowhegPythia_P2012_ttbar_allhad_mtt_1100_1300.merge.DAOD_JETM8.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184178.PowhegPythia_P2012_ttbar_allhad_mtt_1300_1500.merge.DAOD_JETM8.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184179.PowhegPythia_P2012_ttbar_allhad_mtt_1500_1700.merge.DAOD_JETM8.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184180.PowhegPythia_P2012_ttbar_allhad_mtt_1700_2000.merge.DAOD_JETM8.e3232_s1982_s2008_r5787_r5853_p1862/
+mc14_13TeV:mc14_13TeV.184181.PowhegPythia_P2012_ttbar_allhad_mtt_2000p.merge.DAOD_JETM8.e3232_s1982_s2008_r5787_r5853_p1862/
 ```
 
 ### non-all hadronic
