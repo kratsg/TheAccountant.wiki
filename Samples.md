@@ -36,9 +36,18 @@ mc14_13TeV:mc14_13TeV.204541.Herwigpp_UEEE4_CTEQ6L1_Gtt_G1300_T5000_L900.merge.A
 ```
 ## Background
 ### all hadronic
+
+We're going to use the derived xAODs here. In particular, I believe the ones we care about are `JETM6` and `JETM8`. The only(?) data sample that fits what we want is
+
+```
+mc14_13TeV:mc14_13TeV.110351.PowhegPythia_P2012_ttbar_allhad.merge.DAOD_JETM8.e3232_s1982_s2008_r5787_r5853_p1862/
+```
+
+According to the [JetMET Derivations twiki](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/JsvProduction), as well as samples available using `dq2-ls` -- the above is the only one I can find that fits the bill.
+
 ### non-all hadronic
 
-We're going to use the derived xAODs here. In particular, I believe the one we care about is
+We're going to use the derived xAODs here. In particular, I believe the one we care about is `SUSY4`
 
 ```
 mc14_13TeV:mc14_13TeV.110401.PowhegPythia_P2012_ttbar_nonallhad.merge.DAOD_SUSY4.e2928_s1982_s2008_r5787_r5853_p1862/
