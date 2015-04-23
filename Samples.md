@@ -2,11 +2,11 @@
 
 The datasets can be found [here](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/AtlasProductionGroupMC14a#DC14_Datasets) for MC14. The ptag definitions can be found [here](https://twiki.cern.ch/twiki/bin/view/AtlasProtected/DerivationProductionTeam#Info_on_AtlasDerivation_caches_a).
 
+The following can be found on `tier3` at `/share/t3data3/kratsg/xAODs`. Only one root file per sample is included (usually the `AOD.*._000001.pool.root.*` file) to conserve on space for local testing.
+
 ## Signal
 
 ### Gluino to off-shell stops (Gtt)
-
-The following can be found on `tier3` at `/share/t3data3/kratsg/xAODs`. Only one root file per sample is included (usually the `AOD.*._000001.pool.root.*` file) to conserve on space for local testing.
 
 ```
 mc14_13TeV:mc14_13TeV.######.Herwigpp_UEEE4_CTEQ6L1_Gtt_G*_T*_L*.merge.AOD.e3094_s1982_s2008_r5787_r5853/
