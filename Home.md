@@ -1,3 +1,5 @@
+The [internal note](https://cds.cern.ch/record/2011623) contains all the work that we're working on.
+
 * IProcess the benchmark samples:
   * tt Powheg+Pythia 110401 (filtered samples 184172-184176 not used) 
   * tt+EW : Madgraph+Phythia 119355+174832+174833+119353+174830+119583 
