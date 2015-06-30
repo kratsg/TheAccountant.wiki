@@ -2,4 +2,4 @@ This page will detail all of the configuration runs being done. See https://gist
 
 name | comments
 -----|------
-[TA01](https://gist.github.com/kratsg/9832470d5efe73b8b4a7#file-ta01) | 
+[TA01](https://gist.github.com/kratsg/9832470d5efe73b8b4a7#file-ta01) | 17-18-19 contains data, 19 contains MC
