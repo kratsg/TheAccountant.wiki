@@ -4,7 +4,8 @@ This page will detail all of the configuration runs being done.
   - See [this gist](https://gist.github.com/kratsg/9832470d5efe73b8b4a7) for all configurations run. For information about the MultiBJet information, see [SusyMultibjetAnalysis#Samples](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/SusyMultibjetAnalysis#Samples)
 - **type** will often specify both data and mc.
   - Sometimes there are extenuating circumstances where only data is run over or only MC is run over, for a given MBJ run - in that case, plots are made using a combination of both TA runs (data + mc)
-- **output** is the location of the output of the TA run within [faxbox/kratsg/TA/outputs](http://faxbox.usatlas.org/user/kratsg/TheAccountant/outputs), histograms and/or optimization ntuples.
+- **output** is the location of the output of the TA run within [faxbox/kratsg/TA/outputs](http://faxbox.usatlas.org/user/kratsg/TheAccountant/outputs).
+  - These will usually be the histograms and/or optimization ntuples, as well as the `CookTheBooks.log`.
 - **plots** is the location of the plots of the TA run within [faxbox/kratsg/TA/plots](http://faxbox.usatlas.org/user/kratsg/TheAccountant/plots).
   - Plots will usually have the format of `TAXX_MBJYY` or `TAXX_MBJYY.MBJZZ` where `MBJYY`, `MBJZZ` correspond to outputs from Multibjets. If there are multiple runs, the data is usually collected. Every plot made will have a `config_xyz.yml` file associated with it to make it easy to reproduce it exactly in the future, located in [kratsg/TakeOverTheWorld](https://github.com/kratsg/TakeOverTheWorld)
 - **comments** will specify major comments about a particular run if needed.
