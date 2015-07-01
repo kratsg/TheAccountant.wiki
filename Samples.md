@@ -10,6 +10,16 @@ This page will detail all of the configuration runs being done.
 - **comments** will specify major comments about a particular run if needed.
   - Examples include mentioning only a change from standard preselections (see `TA01`) or referencing another run with a `+` change (like a merge or override).
 
+---
+
+Initial standard preselection:
+
+- 4 jets with pT > 30 GeV
+  - 2 b-jets with pT > 30 GeV
+    - loose working point, MV2c20
+- dPhiMin(jet, MET) > 0.4
+- MET > 50 GeV
+
 name | type | outputs | plots | comments
 -----|------|--------|-------|----------
 [TA01](https://gist.github.com/kratsg/9832470d5efe73b8b4a7#file-ta01) | data | [TA01_MBJ17-18-19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/outputs/TA01_MBJ17-18-19) | [TA01_MBJ17-18-19.MBJ19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/plots/TA01_MBJ17-18-19.MBJ19) | standard preselections
