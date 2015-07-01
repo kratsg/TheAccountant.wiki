@@ -28,6 +28,8 @@ name | type | outputs | plots | comments
 [TA01](https://gist.github.com/kratsg/9832470d5efe73b8b4a7#file-ta01) | mc | [TA01_MB19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/outputs/TA01_MB19) | see data | standard preselections
 [TA02](https://gist.github.com/kratsg/9832470d5efe73b8b4a7#file-ta02) | data, mc | [TA02_MBJ17-18-19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/outputs/TA02_MBJ17-18-19) | [TA02_MBJ17-18-19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/plots/TA02_MBJ17-18-19) | pT jet > 100 GeV
 [TA03](https://gist.github.com/kratsg/9832470d5efe73b8b4a7#file-ta03) | data, mc | [TA03_MBJ17-18-19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/outputs/TA03_MBJ17-18-19) | [TA03_MBJ17-18-19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/plots/TA03_MBJ17-18-19) | >= 1 fat jet with pT >= 300 GeV
+[TA04](https://gist.github.com/kratsg/9832470d5efe73b8b4a7#file-ta04) | data, mc | [TA04_MBJ17-18-19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/outputs/TA04_MBJ17-18-19) | [TA04_MBJ17-18-19](http://faxbox.usatlas.org/user/kratsg/TheAccountant/plots/TA04_MBJ17-18-19) | TA03 + substructure plots enabled
+
 
 ---
 
