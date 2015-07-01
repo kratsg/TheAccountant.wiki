@@ -19,6 +19,7 @@ Initial standard preselection:
     - loose working point, MV2c20
 - dPhiMin(jet, MET) > 0.4
 - MET > 50 GeV
+- Exactly 0 leptons (lepton veto)
 
 name | type | outputs | plots | comments
 -----|------|--------|-------|----------
