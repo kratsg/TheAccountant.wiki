@@ -1,6 +1,6 @@
 This page will detail all of the configuration runs being done.
 
-- The **name** gives a name for the job run and clicking it will link you to the configurations for the job that is specified.
+- **name** gives a name for the job run and clicking it will link you to the configurations for the job that is specified.
   - See [this gist](https://gist.github.com/kratsg/9832470d5efe73b8b4a7) for all configurations run. For information about the MultiBJet information, see [SusyMultibjetAnalysis#Samples](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/SusyMultibjetAnalysis#Samples)
 - **type** will often specify both data and mc.
   - Sometimes there are extenuating circumstances where only data is run over or only MC is run over, for a given MBJ run - in that case, plots are made using a combination of both TA runs (data + mc)
