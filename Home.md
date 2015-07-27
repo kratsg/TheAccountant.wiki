@@ -19,3 +19,5 @@ The [internal note](https://cds.cern.ch/record/2011623) contains all the work th
 * Comparison of 25ns samples and 50ns signal samples (probably less important)
 * Comparison of EM+JES calibration and LCW+JES calibration (probably less important, go with LC+JES for walkthrough, but will have to switch to EM+JES for CONF)
 * Comparison of different METs (Track vs RefFinal)
+
+https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/JetEtmissRecommendationsMC15
