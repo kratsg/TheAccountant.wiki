@@ -21,3 +21,4 @@ The [internal note](https://cds.cern.ch/record/2011623) contains all the work th
 * Comparison of different METs (Track vs RefFinal)
 
 https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/JetEtmissRecommendationsMC15
+https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/DerivationFramework/DerivationFrameworkSUSY/trunk/share/SUSY10.py
